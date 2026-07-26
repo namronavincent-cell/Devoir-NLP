@@ -15,3 +15,4 @@ source venv/bin/activate
 pip install requests
 # 4. Sauvegarder la liste des paquets
 pip freeze > requirements.txt
+http://localhost:8888/notebooks/Devoir%20de%20NLP.ipynb
